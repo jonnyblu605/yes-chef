@@ -1,0 +1,759 @@
+[
+  {
+    "id": "spaghetti-meatballs",
+    "name": "Spaghetti + Meatballs",
+    "protein": "Beef",
+    "cuisine": "Italian",
+    "difficulty": "Medium",
+    "tags": [
+      "pasta",
+      "comfort food",
+      "family favorite"
+    ],
+    "sides": [
+      "Garlic bread",
+      "Caesar salad"
+    ]
+  },
+  {
+    "id": "chicken-alfredo",
+    "name": "Chicken Alfredo",
+    "protein": "Chicken",
+    "cuisine": "Italian-American",
+    "difficulty": "Easy",
+    "tags": [
+      "pasta",
+      "creamy",
+      "quick"
+    ],
+    "sides": [
+      "Garlic bread",
+      "Steamed broccoli"
+    ]
+  },
+  {
+    "id": "chicken-enchiladas",
+    "name": "Chicken Enchiladas",
+    "protein": "Chicken",
+    "cuisine": "Mexican",
+    "difficulty": "Medium",
+    "tags": [
+      "spicy",
+      "baked",
+      "cheesy"
+    ],
+    "sides": [
+      "Mexican rice",
+      "Refried beans"
+    ]
+  },
+  {
+    "id": "shredded-pork-tacos",
+    "name": "Shredded Pork Tacos",
+    "protein": "Pork",
+    "cuisine": "Mexican",
+    "difficulty": "Medium",
+    "tags": [
+      "tacos",
+      "slow-cooked",
+      "crowd pleaser"
+    ],
+    "sides": [
+      "Spanish rice",
+      "Corn salsa"
+    ]
+  },
+  {
+    "id": "marry-me-chicken",
+    "name": "Marry Me Chicken",
+    "protein": "Chicken",
+    "cuisine": "Italian-American",
+    "difficulty": "Medium",
+    "tags": [
+      "romantic",
+      "creamy",
+      "special occasion"
+    ],
+    "sides": [
+      "Mashed potatoes",
+      "Green beans"
+    ]
+  },
+  {
+    "id": "chicken-wings",
+    "name": "Chicken Wings",
+    "protein": "Chicken",
+    "cuisine": "American",
+    "difficulty": "Easy",
+    "tags": [
+      "game day",
+      "appetizer",
+      "fried"
+    ],
+    "sides": [
+      "Celery sticks",
+      "Ranch dip",
+      "Blue cheese"
+    ]
+  },
+  {
+    "id": "chicken-marsala",
+    "name": "Chicken Marsala",
+    "protein": "Chicken",
+    "cuisine": "Italian",
+    "difficulty": "Medium",
+    "tags": [
+      "wine sauce",
+      "mushrooms",
+      "elegant"
+    ],
+    "sides": [
+      "Roasted potatoes",
+      "Asparagus"
+    ]
+  },
+  {
+    "id": "coconut-ginger-rice",
+    "name": "Coconut Ginger Rice",
+    "protein": "Vegetarian",
+    "cuisine": "Asian",
+    "difficulty": "Easy",
+    "tags": [
+      "aromatic",
+      "side dish",
+      "vegan"
+    ],
+    "sides": [
+      "Curry vegetables",
+      "Tofu stir-fry"
+    ]
+  },
+  {
+    "id": "chicken-parmesan",
+    "name": "Chicken Parmesan",
+    "protein": "Chicken",
+    "cuisine": "Italian-American",
+    "difficulty": "Medium",
+    "tags": [
+      "breaded",
+      "cheesy",
+      "pasta pairing"
+    ],
+    "sides": [
+      "Spaghetti",
+      "Caesar salad"
+    ]
+  },
+  {
+    "id": "burgers",
+    "name": "Burgers",
+    "protein": "Beef",
+    "cuisine": "American",
+    "difficulty": "Easy",
+    "tags": [
+      "grilled",
+      "casual",
+      "quick"
+    ],
+    "sides": [
+      "French fries",
+      "Coleslaw"
+    ]
+  },
+  {
+    "id": "hot-dog",
+    "name": "Hot Dog",
+    "protein": "Pork/Beef",
+    "cuisine": "American",
+    "difficulty": "Easy",
+    "tags": [
+      "grilled",
+      "casual",
+      "kid-friendly"
+    ],
+    "sides": [
+      "Chips",
+      "Baked beans"
+    ]
+  },
+  {
+    "id": "ribs",
+    "name": "Ribs",
+    "protein": "Pork",
+    "cuisine": "American/BBQ",
+    "difficulty": "Hard",
+    "tags": [
+      "slow-cooked",
+      "smoky",
+      "weekend meal"
+    ],
+    "sides": [
+      "Cornbread",
+      "BBQ beans",
+      "Coleslaw"
+    ]
+  },
+  {
+    "id": "salmon",
+    "name": "Salmon",
+    "protein": "Fish",
+    "cuisine": "Various",
+    "difficulty": "Medium",
+    "tags": [
+      "healthy",
+      "omega-3",
+      "quick"
+    ],
+    "sides": [
+      "Roasted vegetables",
+      "Quinoa",
+      "Lemon rice"
+    ]
+  },
+  {
+    "id": "lasagna",
+    "name": "Lasagna",
+    "protein": "Beef",
+    "cuisine": "Italian",
+    "difficulty": "Hard",
+    "tags": [
+      "baked",
+      "layers",
+      "make-ahead"
+    ],
+    "sides": [
+      "Garlic bread",
+      "Simple salad"
+    ]
+  },
+  {
+    "id": "ziti",
+    "name": "Ziti",
+    "protein": "Beef",
+    "cuisine": "Italian",
+    "difficulty": "Medium",
+    "tags": [
+      "baked pasta",
+      "cheesy",
+      "family-style"
+    ],
+    "sides": [
+      "Garlic bread",
+      "Mixed greens"
+    ]
+  },
+  {
+    "id": "roast-pork-loin",
+    "name": "Roast Pork Loin",
+    "protein": "Pork",
+    "cuisine": "American",
+    "difficulty": "Medium",
+    "tags": [
+      "roasted",
+      "holiday",
+      "sunday dinner"
+    ],
+    "sides": [
+      "Roasted potatoes",
+      "Glazed carrots",
+      "Applesauce"
+    ]
+  },
+  {
+    "id": "pot-roast",
+    "name": "Pot Roast",
+    "protein": "Beef",
+    "cuisine": "American",
+    "difficulty": "Medium",
+    "tags": [
+      "slow-cooked",
+      "comfort food",
+      "sunday dinner"
+    ],
+    "sides": [
+      "Mashed potatoes",
+      "Roasted vegetables"
+    ]
+  },
+  {
+    "id": "chili",
+    "name": "Chili",
+    "protein": "Beef",
+    "cuisine": "American/Tex-Mex",
+    "difficulty": "Medium",
+    "tags": [
+      "spicy",
+      "hearty",
+      "make-ahead"
+    ],
+    "sides": [
+      "Cornbread",
+      "Shredded cheese",
+      "Sour cream"
+    ]
+  },
+  {
+    "id": "fried-chicken",
+    "name": "Fried Chicken",
+    "protein": "Chicken",
+    "cuisine": "American",
+    "difficulty": "Medium",
+    "tags": [
+      "crispy",
+      "southern",
+      "comfort food"
+    ],
+    "sides": [
+      "Mashed potatoes",
+      "Coleslaw",
+      "Biscuits"
+    ]
+  },
+  {
+    "id": "oxtails",
+    "name": "Oxtails",
+    "protein": "Beef",
+    "cuisine": "Various",
+    "difficulty": "Hard",
+    "tags": [
+      "braised",
+      "rich",
+      "special occasion"
+    ],
+    "sides": [
+      "Rice",
+      "Collard greens",
+      "Cornbread"
+    ]
+  },
+  {
+    "id": "tilapia",
+    "name": "Tilapia",
+    "protein": "Fish",
+    "cuisine": "Various",
+    "difficulty": "Easy",
+    "tags": [
+      "mild",
+      "quick",
+      "healthy"
+    ],
+    "sides": [
+      "Rice",
+      "Steamed vegetables",
+      "Lemon wedges"
+    ]
+  },
+  {
+    "id": "quesadillas",
+    "name": "Quesadillas",
+    "protein": "Cheese/Chicken",
+    "cuisine": "Mexican",
+    "difficulty": "Easy",
+    "tags": [
+      "quick",
+      "customizable",
+      "kid-friendly"
+    ],
+    "sides": [
+      "Salsa",
+      "Guacamole",
+      "Sour cream"
+    ]
+  },
+  {
+    "id": "chicken-parm-sliders",
+    "name": "Chicken Parm Sliders (Mini)",
+    "protein": "Chicken",
+    "cuisine": "Italian-American",
+    "difficulty": "Easy",
+    "tags": [
+      "mini",
+      "party food",
+      "appetizer"
+    ],
+    "sides": [
+      "Marinara dipping sauce",
+      "Side salad"
+    ]
+  },
+  {
+    "id": "sloppy-joes",
+    "name": "Sloppy Joes",
+    "protein": "Beef",
+    "cuisine": "American",
+    "difficulty": "Easy",
+    "tags": [
+      "saucy",
+      "casual",
+      "kid-friendly"
+    ],
+    "sides": [
+      "French fries",
+      "Coleslaw",
+      "Pickles"
+    ]
+  },
+  {
+    "id": "salisbury-steak",
+    "name": "Salisbury Steak",
+    "protein": "Beef",
+    "cuisine": "American",
+    "difficulty": "Medium",
+    "tags": [
+      "gravy",
+      "retro",
+      "comfort food"
+    ],
+    "sides": [
+      "Mashed potatoes",
+      "Green beans"
+    ]
+  },
+  {
+    "id": "nachos",
+    "name": "Nachos",
+    "protein": "Beef/Chicken",
+    "cuisine": "Mexican",
+    "difficulty": "Easy",
+    "tags": [
+      "snack",
+      "customizable",
+      "party food"
+    ],
+    "sides": [
+      "Salsa",
+      "Guacamole",
+      "Jalapeños"
+    ]
+  },
+  {
+    "id": "prime-rib-roast",
+    "name": "Prime Rib Roast",
+    "protein": "Beef",
+    "cuisine": "American",
+    "difficulty": "Hard",
+    "tags": [
+      "holiday",
+      "special occasion",
+      "premium"
+    ],
+    "sides": [
+      "Yorkshire pudding",
+      "Horseradish sauce",
+      "Roasted vegetables"
+    ]
+  },
+  {
+    "id": "roast-turkey",
+    "name": "Roast Turkey",
+    "protein": "Turkey",
+    "cuisine": "American",
+    "difficulty": "Hard",
+    "tags": [
+      "holiday",
+      "thanksgiving",
+      "family gathering"
+    ],
+    "sides": [
+      "Stuffing",
+      "Gravy",
+      "Cranberry sauce",
+      "Mashed potatoes"
+    ]
+  },
+  {
+    "id": "cornish-hens",
+    "name": "Cornish Hens",
+    "protein": "Chicken",
+    "cuisine": "American",
+    "difficulty": "Medium",
+    "tags": [
+      "individual portions",
+      "elegant",
+      "special dinner"
+    ],
+    "sides": [
+      "Wild rice",
+      "Roasted vegetables",
+      "Herb butter"
+    ]
+  },
+  {
+    "id": "chimichangas",
+    "name": "Chimichangas",
+    "protein": "Chicken/Beef",
+    "cuisine": "Mexican-American",
+    "difficulty": "Medium",
+    "tags": [
+      "fried",
+      "crispy",
+      "southwestern"
+    ],
+    "sides": [
+      "Mexican rice",
+      "Refried beans",
+      "Sour cream"
+    ]
+  },
+  {
+    "id": "sausage-sandwiches",
+    "name": "Sausage Sandwiches",
+    "protein": "Pork",
+    "cuisine": "Italian-American",
+    "difficulty": "Easy",
+    "tags": [
+      "grilled",
+      "casual",
+      "quick"
+    ],
+    "sides": [
+      "Peppers and onions",
+      "Chips",
+      "Side salad"
+    ]
+  },
+  {
+    "id": "cilantro-chicken-rice",
+    "name": "Cilantro Chicken + Rice",
+    "protein": "Chicken",
+    "cuisine": "Latin",
+    "difficulty": "Easy",
+    "tags": [
+      "fresh",
+      "herb-forward",
+      "light"
+    ],
+    "sides": [
+      "Black beans",
+      "Plantains",
+      "Fresh salsa"
+    ]
+  },
+  {
+    "id": "bbq-pork-sandwiches",
+    "name": "BBQ Pork Sandwiches",
+    "protein": "Pork",
+    "cuisine": "American/BBQ",
+    "difficulty": "Medium",
+    "tags": [
+      "pulled pork",
+      "saucy",
+      "slow-cooked"
+    ],
+    "sides": [
+      "Coleslaw",
+      "Pickles",
+      "Baked beans"
+    ]
+  },
+  {
+    "id": "chicken-tacos",
+    "name": "Chicken Tacos",
+    "protein": "Chicken",
+    "cuisine": "Mexican",
+    "difficulty": "Easy",
+    "tags": [
+      "tacos",
+      "customizable",
+      "quick"
+    ],
+    "sides": [
+      "Mexican rice",
+      "Refried beans",
+      "Salsa"
+    ]
+  },
+  {
+    "id": "fish-tacos",
+    "name": "Fish Tacos",
+    "protein": "Fish",
+    "cuisine": "Mexican",
+    "difficulty": "Medium",
+    "tags": [
+      "tacos",
+      "fresh",
+      "baja-style"
+    ],
+    "sides": [
+      "Cabbage slaw",
+      "Lime crema",
+      "Rice"
+    ]
+  },
+  {
+    "id": "fried-rice",
+    "name": "Fried Rice",
+    "protein": "Chicken/Beef/Shrimp",
+    "cuisine": "Asian",
+    "difficulty": "Medium",
+    "tags": [
+      "one-pan",
+      "quick",
+      "customizable"
+    ],
+    "sides": [
+      "Egg rolls",
+      "Hot and sour soup"
+    ]
+  },
+  {
+    "id": "stir-fry",
+    "name": "Stir Fry",
+    "protein": "Chicken/Beef/Tofu",
+    "cuisine": "Asian",
+    "difficulty": "Easy",
+    "tags": [
+      "quick",
+      "vegetable-packed",
+      "healthy"
+    ],
+    "sides": [
+      "Rice",
+      "Egg rolls",
+      "Wonton soup"
+    ]
+  },
+  {
+    "id": "whole-chicken",
+    "name": "Whole Chicken",
+    "protein": "Chicken",
+    "cuisine": "Various",
+    "difficulty": "Medium",
+    "tags": [
+      "roasted",
+      "sunday dinner",
+      "versatile"
+    ],
+    "sides": [
+      "Roasted vegetables",
+      "Gravy",
+      "Mashed potatoes"
+    ]
+  },
+  {
+    "id": "beef-wellington",
+    "name": "Beef Wellington",
+    "protein": "Beef",
+    "cuisine": "British",
+    "difficulty": "Hard",
+    "tags": [
+      "special occasion",
+      "high protein"
+    ],
+    "sides": [
+      "Roasted vegetables",
+      "Garlic mashed potatoes",
+      "Red wine sauce"
+    ],
+    "ingredients": [
+      "Beef fillet",
+      "Puff pastry",
+      "Mushrooms",
+      "Prosciutto",
+      "Dijon mustard",
+      "Egg yolk",
+      "Thyme",
+      "Salt",
+      "Pepper"
+    ]
+  },
+  {
+    "id": "duck-confit-tacos",
+    "name": "Duck Confit Tacos",
+    "protein": "Duck",
+    "cuisine": "Mexican",
+    "difficulty": "Medium",
+    "tags": [
+      "fun",
+      "casual"
+    ],
+    "sides": [
+      "Mexican street corn",
+      "Pico de gallo"
+    ],
+    "ingredients": [
+      "Duck legs",
+      "Tortillas",
+      "Cabbage",
+      "Avocado",
+      "Lime",
+      "Cilantro",
+      "Spices"
+    ]
+  },
+  {
+    "id": "pan-seared-duck-breast-with-cherry-sauce",
+    "name": "Pan-Seared Duck Breast with Cherry Sauce",
+    "protein": "Duck",
+    "cuisine": "French",
+    "difficulty": "Medium",
+    "tags": [
+      "romantic",
+      "elegant"
+    ],
+    "sides": [
+      "Garlic mashed potatoes",
+      "Steamed asparagus"
+    ],
+    "ingredients": [
+      "Duck breast",
+      "Cherries",
+      "Red wine",
+      "Honey",
+      "Thyme",
+      "Salt",
+      "Pepper"
+    ]
+  },
+  {
+    "id": "turkey-pot-pie",
+    "name": "Turkey Pot Pie",
+    "protein": "Turkey",
+    "cuisine": "American",
+    "difficulty": "Medium",
+    "tags": [
+      "comfort food",
+      "family-friendly"
+    ],
+    "sides": [
+      "mixed greens salad",
+      "mashed potatoes"
+    ],
+    "ingredients": [
+      "turkey breast",
+      "pie crust",
+      "carrots",
+      "peas",
+      "onion",
+      "chicken broth",
+      "butter",
+      "flour"
+    ]
+  },
+  {
+    "id": "garlic-parmesan-chicken-skewers",
+    "name": "Garlic Parmesan Chicken Skewers",
+    "protein": "chicken",
+    "cuisine": "American",
+    "difficulty": "Medium",
+    "tags": [
+      "grilled",
+      "skewers"
+    ],
+    "sides": [
+      "corn on the cob",
+      "potato salad",
+      "coleslaw"
+    ],
+    "ingredients": [
+      "chicken breast",
+      "garlic",
+      "parmesan cheese",
+      "olive oil",
+      "balsamic vinegar",
+      "skewers",
+      "salt",
+      "pepper"
+    ]
+  }
+]

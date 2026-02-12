@@ -1,0 +1,233 @@
+{
+  "plans": [
+    {
+      "id": "50ff91ed-69d7-4428-ac80-0d8f4915c729",
+      "weekStart": "2026-02-04",
+      "meals": {},
+      "createdAt": "2026-02-04T03:26:11.720Z"
+    },
+    {
+      "id": "2a0aeed0-d11d-455e-b29b-8cb5701ee167",
+      "name": "Feb2-15",
+      "weekStart": "2026-02-04",
+      "days": {
+        "w1-monday": {
+          "meals": [
+            {
+              "id": "freestyle-1770848820001-1",
+              "name": "Lemon Garlic Chicken Skewers",
+              "protein": "chicken",
+              "cuisine": "Mediterranean",
+              "difficulty": "Medium",
+              "description": "Juicy chicken skewers marinated in lemon and garlic, grilled to perfection for a flavorful meal.",
+              "ingredients": [
+                "chicken thighs",
+                "lemon juice",
+                "garlic",
+                "olive oil",
+                "oregano",
+                "salt"
+              ],
+              "tags": [
+                "grilling",
+                "outdoor"
+              ],
+              "sides": [
+                "couscous salad",
+                "tzatziki sauce"
+              ]
+            }
+          ],
+          "notes": ""
+        },
+        "w1-tuesday": {
+          "meals": [],
+          "notes": ""
+        },
+        "w1-wednesday": {
+          "meals": [
+            {
+              "id": "chicken-parm-sliders",
+              "name": "Chicken Parm Sliders (Mini)",
+              "protein": "Chicken",
+              "cuisine": "Italian-American",
+              "difficulty": "Easy",
+              "tags": [
+                "mini",
+                "party food",
+                "appetizer"
+              ],
+              "sides": [
+                "Marinara dipping sauce",
+                "Side salad"
+              ]
+            }
+          ],
+          "notes": "2/4\nMosi's recipe"
+        },
+        "w1-thursday": {
+          "meals": [
+            {
+              "id": "quesadillas",
+              "name": "Quesadillas",
+              "protein": "Cheese/Chicken",
+              "cuisine": "Mexican",
+              "difficulty": "Easy",
+              "tags": [
+                "quick",
+                "customizable",
+                "kid-friendly"
+              ],
+              "sides": [
+                "Salsa",
+                "Guacamole",
+                "Sour cream"
+              ]
+            }
+          ],
+          "notes": ""
+        },
+        "w1-friday": {
+          "meals": [
+            {
+              "id": "fish-tacos",
+              "name": "Fish Tacos",
+              "protein": "Fish",
+              "cuisine": "Mexican",
+              "difficulty": "Medium",
+              "tags": [
+                "tacos",
+                "fresh",
+                "baja-style"
+              ],
+              "sides": [
+                "Cabbage slaw",
+                "Lime crema",
+                "Rice"
+              ]
+            }
+          ],
+          "notes": ""
+        },
+        "w1-saturday": {
+          "meals": [
+            {
+              "id": "roast-turkey",
+              "name": "Roast Turkey",
+              "protein": "Turkey",
+              "cuisine": "American",
+              "difficulty": "Hard",
+              "tags": [
+                "holiday",
+                "thanksgiving",
+                "family gathering"
+              ],
+              "sides": [
+                "Stuffing",
+                "Gravy",
+                "Cranberry sauce",
+                "Mashed potatoes"
+              ]
+            }
+          ],
+          "notes": "Stuffing, cranberry sauce, roasted potatoes, green beans."
+        },
+        "w1-sunday": {
+          "meals": [],
+          "notes": ""
+        },
+        "w2-monday": {
+          "meals": [],
+          "notes": ""
+        },
+        "w2-tuesday": {
+          "meals": [
+            {
+              "id": "turkey-pot-pie",
+              "name": "Turkey Pot Pie",
+              "protein": "Turkey",
+              "cuisine": "American",
+              "difficulty": "Medium",
+              "tags": [
+                "comfort food",
+                "family-friendly"
+              ],
+              "sides": [
+                "mixed greens salad",
+                "mashed potatoes"
+              ],
+              "ingredients": [
+                "turkey breast",
+                "pie crust",
+                "carrots",
+                "peas",
+                "onion",
+                "chicken broth",
+                "butter",
+                "flour"
+              ]
+            }
+          ],
+          "notes": ""
+        },
+        "w2-wednesday": {
+          "meals": [
+            {
+              "id": "roast-pork-loin",
+              "name": "Roast Pork Loin",
+              "protein": "Pork",
+              "cuisine": "American",
+              "difficulty": "Medium",
+              "tags": [
+                "roasted",
+                "holiday",
+                "sunday dinner"
+              ],
+              "sides": [
+                "Roasted potatoes",
+                "Glazed carrots",
+                "Applesauce"
+              ]
+            }
+          ],
+          "notes": "Skewers, White Rice, Broccoli"
+        },
+        "w2-thursday": {
+          "meals": [
+            {
+              "id": "fried-rice",
+              "name": "Fried Rice",
+              "protein": "Chicken/Beef/Shrimp",
+              "cuisine": "Asian",
+              "difficulty": "Medium",
+              "tags": [
+                "one-pan",
+                "quick",
+                "customizable"
+              ],
+              "sides": [
+                "Egg rolls",
+                "Hot and sour soup"
+              ]
+            }
+          ],
+          "notes": "leftover pork added. "
+        },
+        "w2-friday": {
+          "meals": [],
+          "notes": ""
+        },
+        "w2-saturday": {
+          "meals": [],
+          "notes": ""
+        },
+        "w2-sunday": {
+          "meals": [],
+          "notes": ""
+        }
+      },
+      "createdAt": "2026-02-04T03:52:37.843Z",
+      "updatedAt": "2026-02-11T22:29:10.357Z"
+    }
+  ]
+}
